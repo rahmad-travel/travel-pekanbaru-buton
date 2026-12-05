@@ -379,6 +379,27 @@
   .sticky-bar .btn{flex:1}
 
 .more-card .route-link{display:inline-block;margin-top:10px;font-weight:700;text-decoration:underline}
+
+/* ===== footer gelap + tombol melayang (gaya baru) ===== */
+.tf-footer{background:#141414;color:#f2f2f2;padding:44px 0 30px;margin-top:0}
+.tf-footer a{color:#f2f2f2}
+.tf-grid{display:grid;grid-template-columns:1fr;gap:26px}
+@media(min-width:860px){.tf-grid{grid-template-columns:1.3fr 1fr 1fr 1fr}}
+.tf-brand{font-size:22px;font-weight:800;display:flex;gap:10px;align-items:center}
+.tf-brand small{display:block;font-size:12px;font-weight:500;color:#bbb}
+.tf-copy{color:#aaa;font-size:13px;margin-top:10px;line-height:1.6}
+.tf-h{font-size:18px;font-weight:700;margin:0 0 14px}
+.tf-row{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;font-size:15px;line-height:1.5}
+.tf-ic{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:#22a35a;color:#fff;display:flex;align-items:center;justify-content:center}
+.tf-soc{display:flex;gap:10px;margin-top:14px}
+.tf-soc a{width:40px;height:40px;border-radius:50%;background:#fff;color:#141414;display:flex;align-items:center;justify-content:center}
+.tf-links{list-style:none;margin:0;padding:0}
+.tf-links li{margin-bottom:10px;font-size:15px}
+.tf-links a{text-decoration:none}
+.tf-links a:hover{text-decoration:underline}
+.tf-float{position:fixed;right:16px;bottom:86px;z-index:60;display:flex;flex-direction:column;gap:10px}
+.tf-float a{width:52px;height:52px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.tf-float a.tf-top{background:#22a35a}
 </style>
 </head>
 <body>
@@ -472,11 +493,42 @@
     </div>
   </section>
 </main>
-<footer>
-  <div class="wrap foot-in">
-    <span><strong>Travel Pekanbaru Buton</strong> — travelpekanbarubuton.web.id • Toyota Innova, Rp140.000 / orang rute Pekanbaru–Buton. Melayani juga Dumai, Medan, Pakning, Teluk Kuantan, Jambi, Aceh, Siak &amp; Sungai Apit.</span>
-    <span style="margin-left:auto">Pemesanan: <a href="https://wa.me/6285874093765?text=Halo%2C%20saya%20mau%20pesan%20travel%20Pekanbaru%E2%80%93Buton." target="_blank" rel="noopener">WhatsApp 0858-7409-3765</a></span>
+<footer class="tf-footer">
+  <div class="wrap tf-grid">
+    <div>
+      <div class="tf-brand"><span class="tf-ic" style="width:42px;height:42px;flex-basis:42px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.79a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span>Travel Pekanbaru Buton<small>Toyota Innova • Berangkat Setiap Hari</small></span></div>
+      <p class="tf-copy">© 2026 Travel Pekanbaru Buton — travelpekanbarubuton.web.id. Travel antar kota dua arah: Pekanbaru, Buton, Dumai, Medan, Padang, Jambi, Aceh, Teluk Kuantan, Pakning, Siak &amp; Sungai Apit.</p>
+      <div class="tf-soc">
+        <a href="https://facebook.com/100039769626147" target="_blank" rel="noopener" aria-label="Facebook Travel Pekanbaru Buton"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3l-.5 3H14v10h-3.5V12H8V9h2.5V7c0-2.5 1.3-4 4-4H17v3h-1.8c-1 0-1.2.4-1.2 1.2V9Z"/></svg></a>
+        <a href="https://www.instagram.com/travelpekanbarubutonpp" target="_blank" rel="noopener" aria-label="Instagram Travel Pekanbaru Buton"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h3 class="tf-h">Alamat</h3>
+      <div class="tf-row"><span class="tf-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.79a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span>Kubang Jaya, Kec. Siak Hulu,<br />Kab. Kampar, Riau</span></div>
+      <p class="tf-copy">Basis keberangkatan area Pekanbaru &amp; Siak Hulu — penjemputan dari alamat penumpang.</p>
+    </div>
+    <div>
+      <h3 class="tf-h">Kontak Kami</h3>
+      <div class="tf-row"><span class="tf-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></span><span>Pekanbaru:<br /><a href="https://wa.me/6285874093765">0858-7409-3765</a></span></div>
+      <div class="tf-row"><span class="tf-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></span><span>Buton:<br /><a href="https://wa.me/6285874093765">0858-7409-3765</a></span></div>
+      <div class="tf-row"><span class="tf-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></span><span>Medan:<br /><a href="https://wa.me/6285874093765">0858-7409-3765</a></span></div>
+      <div class="tf-row"><span class="tf-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></span><span>Padang:<br /><a href="https://wa.me/6281277089775">0812-7708-9775</a></span></div>
+      <div class="tf-row"><span class="tf-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></span><span>Jambi:<br /><a href="https://wa.me/6281277089775">0812-7708-9775</a></span></div>
+    </div>
+    <div>
+      <h3 class="tf-h">Artikel Terbaru</h3>
+      <ul class="tf-links">
+          <li><a href="/artikel-travel-pekanbaru-buton-rp140-ribu.html">Travel Pekanbaru ke Buton Rp140 Ribu: Jadwal, Rute & Cara Pesan</a></li>
+          <li><a href="/artikel-travel-pekanbaru-ke-padang.html">Travel Pekanbaru ke Padang: Harga Rp200 Ribu, Jadwal & Tips Perjalanan</a></li>
+          <li><a href="/artikel-travel-pekanbaru-ke-medan.html">Travel Pekanbaru ke Medan Naik Innova: Harga Rp400 Ribu & Tips Perjalanan Jauh</a></li>
+      </ul>
+    </div>
   </div>
 </footer>
+<div class="tf-float">
+  <a href="https://wa.me/6285874093765" target="_blank" rel="noopener" aria-label="Chat WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+  <a class="tf-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" aria-label="Kembali ke atas"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg></a>
+</div>
 </body>
 </html>
