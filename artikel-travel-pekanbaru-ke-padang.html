@@ -401,7 +401,68 @@
 
 .brand-logo{height:44px;width:auto;border-radius:10px;margin-right:10px;vertical-align:middle}
 .tf-logo{display:block;width:210px;max-width:75%;height:auto;border-radius:12px;margin-bottom:16px}
+
+/* ===== REDESIGN 6 DES 2026: editorial bersih (cream + hijau tua + lime) ===== */
+:root{
+  --bg:#F6F4EC; --surface:#FFFDF7; --surface-2:#EFECE0;
+  --ink:#122A20; --muted:#5F6F66; --line:#DFDACB;
+  --green:#0C4633; --green-dark:#082E21; --green-soft:#E6EFE3;
+}
+::selection{background:#C9F158;color:#0B2E21}
+body{background:var(--bg)}
+.nav{background:rgba(246,244,236,.94);border-bottom:1px solid var(--line)}
+.brand{letter-spacing:-.01em}
+.btn{border-radius:999px;box-shadow:none;font-weight:700;letter-spacing:.01em}
+.btn-ghost{background:transparent;border:1px solid var(--green-dark);color:var(--green-dark)}
+.hero-badge{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,monospace;text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:600;background:#FFFDF7;border:1px solid var(--line);color:var(--green-dark)}
+h1{letter-spacing:-.025em;line-height:1.05;font-weight:800}
+h1 .hl{background:#C9F158;color:#0B2E21;padding:0 .16em;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero-media img{border-radius:20px}
+.price-card{background:#0B2E21;color:#F2F5E9;border:1px solid #0B2E21;border-radius:18px;box-shadow:none}
+.price-card .amount{color:#C9F158}
+.price-card .tag{background:#C9F158;color:#0B2E21}
+.strip{background:#FFFDF7;border-color:var(--line)}
+.strip-item span{font-family:"IBM Plex Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:11px}
+.sec-head h2{letter-spacing:-.02em;font-weight:800}
+.route-card,.more-card,.panel{background:#FFFDF7;border:1px solid var(--line);border-radius:18px;box-shadow:0 1px 0 rgba(18,42,32,.05)}
+.route-stop .city{font-weight:800;letter-spacing:-.01em}
+.route-stop .lbl,.cta-contact .lbl{font-family:"IBM Plex Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:11px}
+.chip{background:#F1EFE4;border:1px solid var(--line);border-radius:999px}
+.route-foot .rp{color:var(--green-dark)}
+.summary{background:#0B2E21;color:#EFF4E6;border-radius:18px;border:1px solid #0B2E21}
+.summary h3{color:#fff}
+.sum-row dt{color:#A9C3B2}
+.sum-total .t-val{color:#C9F158}
+.msg-preview{background:#123B2A;color:#DDE8D8;border:1px solid #1E4D38}
+.step .num{background:#0B2E21;color:#C9F158;font-family:"IBM Plex Mono",ui-monospace,monospace}
+.faq details{background:#FFFDF7;border:1px solid var(--line);border-radius:14px}
+.cta-final{background:#0B2E21;color:#F2F5E9;border-radius:22px}
+.cta-final h2{color:#fff}
+.cta-final p{color:#C4D4C6}
+.cta-contact .num{color:#C9F158}
+.gallery img,.gallery figure{border-radius:16px}
+.armada-main img{border-radius:18px}
+.tf-footer{background:#0B2E21}
+.tf-h{font-family:"IBM Plex Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:#C9F158}
+.sticky-bar{background:rgba(255,253,247,.96);border-top:1px solid var(--line)}
+/* ===== PERBAIKAN WARNA 6 DES 2026: kunci tema terang di semua mode ===== */
+:root{
+  --amber:#E9A319; --amber-soft:#FDF0D3;
+  --wa:#128C4A; --wa-dark:#0E733C;
+  --shadow:0 12px 32px rgba(18,42,32,.10);
+  color-scheme:light;
+}
+.route-note{background:var(--amber-soft);color:var(--ink)}
+.route-note p{color:var(--ink)}
+.cta-contact{color:var(--ink)}
+.cta-contact .num{color:var(--green-dark)}
+.tf-float a{background:var(--wa)}
+.tf-float a.tf-top{background:var(--green-dark)}
+
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
 </head>
 <body>
 <header class="nav">
