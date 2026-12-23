@@ -649,6 +649,50 @@ h1 .hl{background:#C9F158;color:#0B2E21;padding:0 .16em;border-radius:8px;-webki
     #scroll-progress{display:none}
   }
 </style>
+<!-- kontras-warna-v1: satu keluarga hijau, teks terbaca di panel gelap & kartu terang -->
+<style id="kontras-warna-css">
+  /* latar & progres: hijau ke lime, tanpa oranye yang tabrakan */
+  body{background-image:
+      radial-gradient(560px 320px at 88% -60px, rgba(12,70,51,.13), transparent 70%),
+      radial-gradient(520px 300px at -120px 32%, rgba(201,241,88,.16), transparent 70%)}
+  #scroll-progress{background:linear-gradient(90deg,#0C4633,#128C4A,#C9F158)}
+  /* kartu terang: teks hijau tua terbaca */
+  .route-card,.more-card,.panel,.feat,.step,.faq details{background:#FFFDF7;color:#122A20}
+  .more-card p,.feat p,.step p,.faq .a,.panel .hint,.hero-points li,.brand small,.nav-links a{color:#40584C}
+  .chip{background:#F1EFE4;color:#40584C}
+  .chip strong{color:#122A20}
+  .seg button[aria-pressed="true"]{background:#0C4633;border-color:#0C4633;color:#fff}
+  /* strip info putih: dulu teks #EAF6F0 pucat di atas #FFFDF7 */
+  .strip{background:#FFFDF7;color:#122A20;border:1px solid var(--line,#DFDACB)}
+  .strip-item{color:#122A20}
+  .strip-item span{color:#40584C;opacity:1}
+  .strip-item svg{color:#0C4633}
+  /* panel gelap: teks putih/lime terbaca */
+  .price-card{background:#0B2E21;color:#F2F5E9}
+  .price-card .amount{color:#C9F158}
+  .price-card .per{color:#C4D4C6}
+  .price-card .tag{background:#C9F158;color:#0B2E21}
+  .summary{background:#0B2E21;color:#EFF4E6}
+  .summary h3{color:#fff}
+  .sum-row dt{color:#A9C3B2}
+  .sum-row dd{color:#fff}
+  .sum-total .t-val{color:#C9F158}
+  .msg-preview{background:#123B2A;color:#DDE8D8;border:1px solid #1E4D38}
+  .summary .btn-copy{color:#F2F5E9;border-color:rgba(255,255,255,.35)}
+  /* CTA akhir + panel WhatsApp: dulu label/nomor hijau tua di atas hijau tua */
+  .cta-final{background:#0B2E21;color:#F2F5E9}
+  .cta-final h2{color:#fff}
+  .cta-final p{color:#C4D4C6;opacity:1}
+  .cta-contact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#F2F5E9}
+  .cta-contact .lbl{color:#C4D4C6;opacity:1}
+  .cta-contact .num{color:#C9F158}
+  /* footer gelap */
+  .tf-footer{background:#0B2E21;color:#F2F5E9}
+  .tf-footer a{color:#F2F5E9}
+  .tf-brand small,.tf-copy{color:#C4D4C6}
+  .tf-h{color:#C9F158}
+  .tf-soc a{background:#FFFDF7;color:#0B2E21}
+</style>
 <script id="tampilan-smooth-js">
 (function(){
   "use strict";
